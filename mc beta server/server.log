@@ -1,0 +1,152 @@
+2026-11-28 17:27:39 [INFO] Starting minecraft server version Beta 1.7.3
+2026-11-28 17:27:39 [INFO] Loading properties
+2026-11-28 17:27:39 [WARNING] server.properties does not exist
+2026-11-28 17:27:39 [INFO] Generating new properties file
+2026-11-28 17:27:39 [INFO] Starting Minecraft server on *:25565
+2026-11-28 17:27:39 [WARNING] Failed to load ban list: java.io.FileNotFoundException: banned-players.txt (The system cannot find the file specified)
+2026-11-28 17:27:39 [WARNING] Failed to load ip ban list: java.io.FileNotFoundException: banned-ips.txt (The system cannot find the file specified)
+2026-11-28 17:27:39 [WARNING] Failed to load ip ban list: java.io.FileNotFoundException: ops.txt (The system cannot find the file specified)
+2026-11-28 17:27:39 [WARNING] Failed to load white-list: java.io.FileNotFoundException: white-list.txt (The system cannot find the file specified)
+2026-11-28 17:27:39 [INFO] Preparing level "world"
+2026-11-28 17:27:40 [INFO] Preparing start region for level 0
+2026-11-28 17:27:41 [INFO] Preparing spawn area: 20%
+2026-11-28 17:27:42 [INFO] Preparing spawn area: 48%
+2026-11-28 17:27:43 [INFO] Preparing spawn area: 85%
+2026-11-28 17:27:43 [INFO] Preparing start region for level 1
+2026-11-28 17:27:44 [INFO] Preparing spawn area: 12%
+2026-11-28 17:27:45 [INFO] Preparing spawn area: 24%
+2026-11-28 17:27:46 [INFO] Preparing spawn area: 40%
+2026-11-28 17:27:47 [INFO] Preparing spawn area: 48%
+2026-11-28 17:27:48 [INFO] Preparing spawn area: 65%
+2026-11-28 17:27:49 [INFO] Preparing spawn area: 73%
+2026-11-28 17:27:50 [INFO] Preparing spawn area: 77%
+2026-11-28 17:27:51 [INFO] Preparing spawn area: 93%
+2026-11-28 17:27:52 [INFO] Preparing spawn area: 93%
+2026-11-28 17:27:53 [INFO] Done (13115746700ns)! For help, type "help" or "?"
+2026-11-28 17:28:02 [INFO] Stopping server
+2026-11-28 17:28:02 [INFO] Saving chunks
+2026-11-28 17:28:03 [INFO] Saving chunks
+2026-11-28 17:29:45 [INFO] Starting minecraft server version Beta 1.7.3
+2026-11-28 17:29:45 [INFO] Loading properties
+2026-11-28 17:29:45 [INFO] Starting Minecraft server on *:25565
+2026-11-28 17:29:45 [INFO] Preparing level "world"
+2026-11-28 17:29:45 [INFO] Preparing start region for level 0
+2026-11-28 17:29:45 [INFO] Preparing start region for level 1
+2026-11-28 17:29:45 [INFO] Done (795493500ns)! For help, type "help" or "?"
+2026-11-28 17:29:47 [INFO] Stopping server
+2026-11-28 17:29:47 [INFO] Saving chunks
+2026-11-28 17:29:47 [INFO] Saving chunks
+2026-11-28 17:38:44 [INFO] Starting minecraft server version Beta 1.7.3
+2026-11-28 17:38:44 [INFO] Loading properties
+2026-11-28 17:38:44 [INFO] Starting Minecraft server on *:25565
+2026-11-28 17:38:44 [WARNING] **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+2026-11-28 17:38:44 [WARNING] The server will make no attempt to authenticate usernames. Beware.
+2026-11-28 17:38:44 [WARNING] While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+2026-11-28 17:38:44 [WARNING] To change this, set "online-mode" to "true" in the server.settings file.
+2026-11-28 17:38:44 [INFO] Preparing level "world"
+2026-11-28 17:38:44 [INFO] Preparing start region for level 0
+2026-11-28 17:38:44 [INFO] Preparing start region for level 1
+2026-11-28 17:38:44 [INFO] Done (282810700ns)! For help, type "help" or "?"
+2026-11-28 17:40:28 [INFO] Pinknim [/127.0.0.1:49974] logged in with entity id 74 at (-37.5, 57.62000000476837, -15.5)
+2026-11-28 17:40:40 [INFO] Pinknim lost connection: disconnect.quitting
+2026-11-28 17:41:15 [INFO] Pinknim [/127.0.0.1:61476] logged in with entity id 2204 at (-22.5324953557704, 64.0, -10.756610876260916)
+2026-11-28 17:41:18 [INFO] Pinknim lost connection: disconnect.quitting
+2026-11-28 17:41:29 [INFO] Pinknim [/192.168.1.59:61480] logged in with entity id 2290 at (-22.5324953557704, 64.0, -10.756610876260916)
+2026-11-28 17:41:39 [INFO] Pinknim lost connection: disconnect.quitting
+2026-11-28 17:45:50 [INFO] Pinknim [/127.0.0.1:55554] logged in with entity id 2719 at (-16.661841836983037, 64.0, -7.0139594446391875)
+2026-11-28 17:46:10 [INFO] Pinknim lost connection: disconnect.quitting
+2026-11-28 17:47:07 [INFO] Stopping server
+2026-11-28 17:47:07 [INFO] Saving chunks
+2026-11-28 17:47:07 [INFO] Saving chunks
+2026-11-28 18:50:57 [INFO] Starting minecraft server version Beta 1.7.3
+2026-11-28 18:50:57 [INFO] Loading properties
+2026-11-28 18:50:57 [INFO] Starting Minecraft server on *:25565
+2026-11-28 18:50:57 [WARNING] **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+2026-11-28 18:50:57 [WARNING] The server will make no attempt to authenticate usernames. Beware.
+2026-11-28 18:50:57 [WARNING] While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+2026-11-28 18:50:57 [WARNING] To change this, set "online-mode" to "true" in the server.settings file.
+2026-11-28 18:50:57 [INFO] Preparing level "world"
+2026-11-28 18:50:57 [INFO] Preparing start region for level 0
+2026-11-28 18:50:57 [INFO] Preparing start region for level 1
+2026-11-28 18:50:57 [INFO] Done (296392900ns)! For help, type "help" or "?"
+2026-11-28 18:51:47 [INFO] Pinknim [/127.0.0.1:54096] logged in with entity id 124 at (-4.443067718362164, 64.0, 11.227960238975228)
+2026-11-28 18:51:53 [INFO] Pinknim lost connection: disconnect.quitting
+2026-11-28 18:58:39 [INFO] Pinknim [/127.0.0.1:51911] logged in with entity id 407 at (-4.965144005097304, 64.0, 11.810809008250732)
+2026-11-28 18:58:42 [INFO] Pinknim lost connection: disconnect.quitting
+2026-11-28 19:00:00 [INFO] Pinknim [/127.0.0.1:60606] logged in with entity id 503 at (-4.965144005097304, 64.0, 11.810809008250732)
+2026-11-28 19:00:19 [INFO] Unknown console command. Type "help" for help.
+2026-11-28 19:00:23 [INFO] To run the server without a gui, start it like this:
+2026-11-28 19:00:23 [INFO]    java -Xmx1024M -Xms1024M -jar minecraft_server.jar nogui
+2026-11-28 19:00:23 [INFO] Console commands:
+2026-11-28 19:00:23 [INFO]    help  or  ?               shows this message
+2026-11-28 19:00:23 [INFO]    kick <player>             removes a player from the server
+2026-11-28 19:00:23 [INFO]    ban <player>              bans a player from the server
+2026-11-28 19:00:23 [INFO]    pardon <player>           pardons a banned player so that they can connect again
+2026-11-28 19:00:23 [INFO]    ban-ip <ip>               bans an IP address from the server
+2026-11-28 19:00:23 [INFO]    pardon-ip <ip>            pardons a banned IP address so that they can connect again
+2026-11-28 19:00:23 [INFO]    op <player>               turns a player into an op
+2026-11-28 19:00:23 [INFO]    deop <player>             removes op status from a player
+2026-11-28 19:00:23 [INFO]    tp <player1> <player2>    moves one player to the same location as another player
+2026-11-28 19:00:23 [INFO]    give <player> <id> [num]  gives a player a resource
+2026-11-28 19:00:23 [INFO]    tell <player> <message>   sends a private message to a player
+2026-11-28 19:00:23 [INFO]    stop                      gracefully stops the server
+2026-11-28 19:00:23 [INFO]    save-all                  forces a server-wide level save
+2026-11-28 19:00:23 [INFO]    save-off                  disables terrain saving (useful for backup scripts)
+2026-11-28 19:00:23 [INFO]    save-on                   re-enables terrain saving
+2026-11-28 19:00:23 [INFO]    list                      lists all currently connected players
+2026-11-28 19:00:23 [INFO]    say <message>             broadcasts a message to all players
+2026-11-28 19:00:23 [INFO]    time <add|set> <amount>   adds to or sets the world time (0-24000)
+2026-11-28 19:00:31 [INFO] CONSOLE: Set time to 5000
+2026-11-28 19:04:00 [INFO] Pinknim lost connection: disconnect.quitting
+2026-11-28 19:04:29 [INFO] Stopping server
+2026-11-28 19:04:29 [INFO] Saving chunks
+2026-11-28 19:04:29 [INFO] Saving chunks
+2026-11-28 19:05:02 [INFO] Starting minecraft server version Beta 1.7.3
+2026-11-28 19:05:02 [INFO] Loading properties
+2026-11-28 19:05:02 [INFO] Starting Minecraft server on 192.168.1.59:25565
+2026-11-28 19:05:02 [WARNING] **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+2026-11-28 19:05:02 [WARNING] The server will make no attempt to authenticate usernames. Beware.
+2026-11-28 19:05:02 [WARNING] While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+2026-11-28 19:05:02 [WARNING] To change this, set "online-mode" to "true" in the server.settings file.
+2026-11-28 19:05:02 [INFO] Preparing level "world"
+2026-11-28 19:05:02 [INFO] Preparing start region for level 0
+2026-11-28 19:05:02 [INFO] Preparing start region for level 1
+2026-11-28 19:05:02 [INFO] Done (333620700ns)! For help, type "help" or "?"
+2026-11-28 19:05:55 [INFO] Stopping server
+2026-11-28 19:05:55 [INFO] Saving chunks
+2026-11-28 19:05:55 [INFO] Saving chunks
+2026-11-28 19:05:59 [INFO] Starting minecraft server version Beta 1.7.3
+2026-11-28 19:05:59 [INFO] Loading properties
+2026-11-28 19:05:59 [INFO] Starting Minecraft server on woody-daily.tun.ply.gg:25565
+2026-11-28 19:05:59 [WARNING] **** FAILED TO BIND TO PORT!
+2026-11-28 19:05:59 [WARNING] The exception was: java.net.BindException: Cannot assign requested address: bind
+2026-11-28 19:05:59 [WARNING] Perhaps a server is already running on that port?
+2026-11-28 19:06:00 [INFO] Stopping server
+2026-11-28 19:06:03 [INFO] Starting minecraft server version Beta 1.7.3
+2026-11-28 19:06:04 [INFO] Loading properties
+2026-11-28 19:06:04 [INFO] Starting Minecraft server on woody-daily.tun.ply.gg:25565
+2026-11-28 19:06:04 [WARNING] **** FAILED TO BIND TO PORT!
+2026-11-28 19:06:04 [WARNING] The exception was: java.net.BindException: Cannot assign requested address: bind
+2026-11-28 19:06:04 [WARNING] Perhaps a server is already running on that port?
+2026-11-28 19:06:22 [INFO] Stopping server
+2026-11-28 19:06:23 [INFO] Starting minecraft server version Beta 1.7.3
+2026-11-28 19:06:23 [INFO] Loading properties
+2026-11-28 19:06:23 [INFO] Starting Minecraft server on woody-daily.tun.ply.gg:48127
+2026-11-28 19:06:23 [WARNING] **** FAILED TO BIND TO PORT!
+2026-11-28 19:06:23 [WARNING] The exception was: java.net.BindException: Cannot assign requested address: bind
+2026-11-28 19:06:23 [WARNING] Perhaps a server is already running on that port?
+2026-11-28 19:06:51 [INFO] Stopping server
+2026-11-28 19:08:18 [INFO] Starting minecraft server version Beta 1.7.3
+2026-11-28 19:08:18 [INFO] Loading properties
+2026-11-28 19:08:18 [INFO] Starting Minecraft server on *:48127
+2026-11-28 19:08:18 [WARNING] **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+2026-11-28 19:08:18 [WARNING] The server will make no attempt to authenticate usernames. Beware.
+2026-11-28 19:08:18 [WARNING] While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+2026-11-28 19:08:18 [WARNING] To change this, set "online-mode" to "true" in the server.settings file.
+2026-11-28 19:08:18 [INFO] Preparing level "world"
+2026-11-28 19:08:18 [INFO] Preparing start region for level 0
+2026-11-28 19:08:18 [INFO] Preparing start region for level 1
+2026-11-28 19:08:18 [INFO] Done (333485400ns)! For help, type "help" or "?"
+2026-11-28 19:08:40 [INFO] Stopping server
+2026-11-28 19:08:40 [INFO] Saving chunks
+2026-11-28 19:08:40 [INFO] Saving chunks
